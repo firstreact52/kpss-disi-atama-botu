@@ -2558,24 +2558,24 @@
 },
 "kaynak_sagligi":{
 "kariyerkapisi":{
-"hata":14,
+"hata":15,
 "uyari":true,
-"son_hata":"HTTPSConnectionPool(host='api.kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /api/ilan/GetIseAlimPage (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.kariyerkapisi.gov.tr', port=443) at 0x7e26c6c356d0>, 'Connection to api.kariyerkapisi.gov.tr timed out. (connect timeout=6"
+"son_hata":"HTTPSConnectionPool(host='api.kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /api/ilan/GetIseAlimPage (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.kariyerkapisi.gov.tr', port=443) at 0x74fbfff0cc50>, 'Connection to api.kariyerkapisi.gov.tr timed out. (connect timeout=6"
 },
 "resmigazete":{
 "hata":0,
 "uyari":false,
-"son_basari":1796025110.7112768
+"son_basari":1796055604.861843
 },
 "memurlar":{
 "hata":0,
 "uyari":false,
-"son_basari":1796025122.8348472
+"son_basari":1796055609.4884295
 },
 "haber":{
 "hata":0,
 "uyari":false,
-"son_basari":1796025127.7673311
+"son_basari":1796055614.4587157
 }
 },
 "gunluk":{
@@ -2588,7 +2588,7 @@
 "gonderilen":0
 },
 "ilk_calisma_bitti":true,
-"son_calisma":"2026-11-30T10:51:28+03:00",
-"son_ozet":"2026-11-29",
+"son_calisma":"2026-11-30T19:19:56+03:00",
+"son_ozet":"2026-11-30",
 "kpssli_gecis_bitti":true
 }
