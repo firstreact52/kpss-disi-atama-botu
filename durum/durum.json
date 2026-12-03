@@ -421,7 +421,9 @@
 "memurlar:87157":1796287791.8297691,
 "haber:e90d3d8ad99354e4":1796287791.8297691,
 "haber:69cc12c8b0b79420":1796287791.8297691,
-"haber:8de5d98d1a017639":1796287791.8297691
+"haber:8de5d98d1a017639":1796287791.8297691,
+"haber:1175dd9a08b2f721":1796318199.718288,
+"haber:3f98854c23e749f6":1796318199.718288
 },
 "kayitlar":[
 {
@@ -3462,6 +3464,72 @@
 ]
 ],
 "govde":"🟢 <b>KPSS ŞARTSIZ</b>  <i>(haber)</i>\n\n<b>Ankaralılara İş: ABB ve Etimesgut Belediyesi KPSS'siz personel alımı yapıyor</b>\n📝 Haberde KPSS şartı olmadığı yazıyor — resmî ilanı mutlaka kontrol et."
+},
+{
+"anahtar":"haber:1175dd9a08b2f721",
+"kaynak":"haber",
+"karar":"kpsssiz",
+"iz":{
+"kurum":[
+"ankara",
+"belediy",
+"buyukse"
+],
+"baslik":[
+"ankara",
+"buyukse",
+"kpss",
+"sartsiz",
+"yapacak"
+],
+"mh":"",
+"son":null,
+"kadro":"32",
+"kaynak":"haber"
+},
+"ts":1796318199.718288,
+"baslik":"Ankara Büyükşehir Belediyesi KPSS Şartsız 32 Personel Alımı Yapacak",
+"son":null,
+"linkler":[
+[
+"Haber (Memur 365)",
+"https://news.google.com/rss/articles/CBMitgFBVV95cUxOYjNnc25jYkpTSEZmSEdUNVBxd3BwdlBKenVULUdoQVJ3Ti1YTm5hX0JZczkxTkhLYzV6ck41S2Y4T3ZGemMzMkZpYUR4Q0dvZGN1MXlxeS1sSk96UEVOMkdMY3BtcHdSckFNR09CSm96M0hhU08wcXhMRzE2RGU0OUt6b1l6ZnYwLWxjR1V0QjdkTTQ0aUdXVUs3WW41WW1lZ3RSV01KdGgwaVk2VlQ0NVRTSzVBUdIBuwFBVV95cUxQMXAyc2NDSGZweE14bS1DREgxYUg2Wk1mUkx3Vk16T3lwbkpaWDFUNmQyMk5obFdQd2VTVWtmWW50bUhBbWF2NVVNMlpQNlZlb2p4eWtEaFFCV0pnVHRmSmVNZXljcTFVVlkzblpwQzNMcmVYUU1FY3RkNVBIQnpBeUxsMENlSk5HX2VUaXg4NlE5SnVjUldFSEpYNUs2SHhDWWFjY0E3MDVHWW9mVVgzeEYwMlMzQ2dsN2R3?oc=5"
+]
+],
+"govde":"🟢 <b>KPSS ŞARTSIZ</b>  <i>(haber)</i>\n\n<b>Ankara Büyükşehir Belediyesi KPSS Şartsız 32 Personel Alımı Yapacak</b>\n👥 Kadro: 32\n📍 Yer: Ankara\n📝 Haberde KPSS şartı olmadığı yazıyor — resmî ilanı mutlaka kontrol et."
+},
+{
+"anahtar":"haber:3f98854c23e749f6",
+"kaynak":"haber",
+"karar":"kpsssiz",
+"iz":{
+"kurum":[
+"aydin",
+"belediy",
+"da",
+"iki"
+],
+"baslik":[
+"aydin",
+"iki",
+"kpss",
+"siz"
+],
+"mh":"",
+"son":null,
+"kadro":null,
+"kaynak":"haber"
+},
+"ts":1796318199.718288,
+"baslik":"Aydın'da iki belediye şirketinden KPSS'siz personel alımı",
+"son":null,
+"linkler":[
+[
+"Haber (Aydın Times)",
+"https://news.google.com/rss/articles/CBMiigFBVV95cUxPZnVULXUza3hwYjhIN1RETnEyX0JJalE5VW1ZMjN6eHhlajB5bm1lbmN3ZXpCTlc1NklKdjZQdV9PanM2TkVGdzB0UXJZY1M0bnVaZ2lsOE5ad0lMZ0VkcHpwM29WS191QzR5SXhYOVc5ZVgzZGFwS3FFU2tHTTJiZ0ZiT0R5dHBob2c?oc=5"
+]
+],
+"govde":"🟢 <b>KPSS ŞARTSIZ</b>  <i>(haber)</i>\n\n<b>Aydın'da iki belediye şirketinden KPSS'siz personel alımı</b>\n📍 Yer: Aydın\n📝 Haberde KPSS şartı olmadığı yazıyor — resmî ilanı mutlaka kontrol et."
 }
 ],
 "bekleyen_belirsiz":[],
@@ -3773,6 +3841,14 @@
 {
 "tip":"yeni",
 "anahtar":"haber:8de5d98d1a017639"
+},
+{
+"tip":"yeni",
+"anahtar":"haber:1175dd9a08b2f721"
+},
+{
+"tip":"yeni",
+"anahtar":"haber:3f98854c23e749f6"
 }
 ],
 "memurlar":{
@@ -3781,29 +3857,29 @@
 },
 "kaynak_sagligi":{
 "kariyerkapisi":{
-"hata":20,
+"hata":21,
 "uyari":true,
-"son_hata":"HTTPSConnectionPool(host='api.kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /api/ilan/GetIseAlimPage (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.kariyerkapisi.gov.tr', port=443) at 0x701df83aa3f0>, 'Connection to api.kariyerkapisi.gov.tr timed out. (connect timeout=6"
+"son_hata":"HTTPSConnectionPool(host='api.kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /api/ilan/GetIseAlimPage (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.kariyerkapisi.gov.tr', port=443) at 0x7b7652ac74a0>, 'Connection to api.kariyerkapisi.gov.tr timed out. (connect timeout=6"
 },
 "resmigazete":{
 "hata":0,
 "uyari":false,
-"son_basari":1796287827.0341268
+"son_basari":1796318208.2617874
 },
 "memurlar":{
 "hata":0,
 "uyari":false,
-"son_basari":1796287837.78086
+"son_basari":1796318214.7223444
 },
 "haber":{
 "hata":0,
 "uyari":false,
-"son_basari":1796287842.750266
+"son_basari":1796318219.4904606
 }
 },
 "gunluk":{
 "tarih":"2026-12-03",
-"taranan":31,
+"taranan":33,
 "elenen":23,
 "kpssli":1,
 "kpssli_gonderilen":1,
@@ -3811,7 +3887,7 @@
 "gonderilen":0
 },
 "ilk_calisma_bitti":true,
-"son_calisma":"2026-12-03T11:49:51+03:00",
-"son_ozet":"2026-12-02",
+"son_calisma":"2026-12-03T20:16:39+03:00",
+"son_ozet":"2026-12-03",
 "kpssli_gecis_bitti":true
 }
