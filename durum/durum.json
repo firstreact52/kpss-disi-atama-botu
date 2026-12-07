@@ -496,7 +496,21 @@
 "resmigazete:20261206-4-2":1796542111.8443716,
 "resmigazete:20261206-4-3":1796542111.8443716,
 "resmigazete:20261206-4-4":1796542111.8443716,
-"haber:be09667aa45e92ac":1796572746.017439
+"haber:be09667aa45e92ac":1796572746.017439,
+"resmigazete:20261207-4-1":1796629933.4921792,
+"resmigazete:20261207-4-2":1796629933.4921792,
+"resmigazete:20261207-4-3":1796629933.4921792,
+"resmigazete:20261207-4-4":1796629933.4921792,
+"resmigazete:20261207-4-5":1796629933.4921792,
+"resmigazete:20261207-4-6":1796629933.4921792,
+"resmigazete:20261207-4-7":1796629933.4921792,
+"memurlar:87175":1796629933.4921792,
+"memurlar:87176":1796629933.4921792,
+"memurlar:87177":1796629933.4921792,
+"memurlar:87178":1796629933.4921792,
+"memurlar:87179":1796629933.4921792,
+"memurlar:87180":1796629933.4921792,
+"haber:c8e910d8f7c1d931":1796629933.4921792
 },
 "kayitlar":[
 {
@@ -1089,13 +1103,18 @@
 [
 "memurlar.net",
 "https://ilan.memurlar.net/ilan/87150"
+],
+[
+"Resmî Gazete",
+"https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261207-4-1.pdf"
 ]
 ],
 "govde":"🟢 <b>KPSS ŞARTSIZ</b>  <i>(haber)</i>\n\n<b>Karayolları KPSS şartsız sürekli işçi alacak!</b>\n📝 Haberde KPSS şartı olmadığı yazıyor — resmî ilanı mutlaka kontrol et.",
 "mesaj_id":19,
 "notlar":[
 "⚠️ <b>Güncelleme:</b> Resmî Gazete metninde KPSS şartı görünüyor, dikkat!",
-"⚠️ <b>Güncelleme:</b> memurlar.net metninde KPSS şartı görünüyor, dikkat!"
+"⚠️ <b>Güncelleme:</b> memurlar.net metninde KPSS şartı görünüyor, dikkat!",
+"⚠️ <b>Güncelleme:</b> Resmî Gazete metninde KPSS şartı görünüyor, dikkat!"
 ]
 },
 {
@@ -3948,6 +3967,37 @@
 ]
 ],
 "govde":"🔵 <b>KPSS ŞARTLI</b>\n\n<b>İstanbul Üniversitesi-Cerrahpaşa 59 sözleşmeli personel alacak</b>\n👥 Kadro: 59\n🎓 Eğitim: Lise, Ön lisans, Lisans\n📍 Yer: İstanbul\n⏳ Son başvuru: <b>19 Aralık 2026</b> (14 gün kaldı)\n📝 KPSS puanı isteniyor."
+},
+{
+"anahtar":"resmigazete:20261207-4-2",
+"kaynak":"resmigazete",
+"karar":"kpssli",
+"iz":{
+"kurum":[
+"orman",
+"tarim"
+],
+"baslik":[
+"gazete",
+"orman",
+"resmi",
+"tarim"
+],
+"mh":"GrBcAKE4AgCxMjAAEhoEALuMDgACLhUAFrMtALPIewBXgxEAC54iAKKdZQDVeSMAm9Z9ACwUKwBfyAMAo1sQALcaLwCf8isAm20nABjCAAB6ixkAF3GcAD/0HwD1oR4A65NdALEGTgDH6BQAaCVPAK9uwAC9AQkAyH44AAB4NQCjSggAq5AMAMxtOwB7wgcATXVtACUgBgD/axMAnXELANKBFgA7o5EAuZFHABcMBADh6RoAHWEBAPf+2gDnCggAR5MbAHVGVAC2iBAAbvlfAObQewDaP1wA75cAAPnWFACgFRQAeGoiAJ3mAgBpZhMA/asGAI6RKQD8lxIAAD8wADy3HgB1scEApCk8APKqAADS9BYAzVxFAPWGDACnVCUA6l4bAJP2JgC12j8A+oMFAKyCAgBIrAUAX98nAGJqbQAdjUkADC83APErAgC28wAAlJckAOlBCABjb54AAveCAIk4bwDqyTcAi4wxAMaTHwCNsRYA0TTkACWqIwAqBBkAAcAmAK0KCgD4TikA/m0JALWpCgCUcEkAYM8FAOBiGQC+phwA8a8gALqlKgCiUYUAcG0dANeDBgChaxoAwlgRAPGxCwAwxRAAosJYAAr/GwDCKUoAYU4qAFiuVgB5VEAAAeQBAAIMAAB304sAFuOYAP7WBQAHr0AAL40gAJNrCAA=",
+"son":null,
+"kadro":null,
+"kaynak":"resmigazete"
+},
+"ts":1796629933.4921792,
+"baslik":"Tarım ve Orman Bakanlığı – Resmî Gazete ilanı (07.12.2026)",
+"son":null,
+"linkler":[
+[
+"Resmî Gazete",
+"https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261207-4-2.pdf"
+]
+],
+"govde":"🔵 <b>KPSS ŞARTLI</b>\n\n<b>Tarım ve Orman Bakanlığı – Resmî Gazete ilanı (07.12.2026)</b>\n🏛 Tarım ve Orman Bakanlığından\n📝 KPSS puanı isteniyor."
 }
 ],
 "bekleyen_belirsiz":[],
@@ -4315,45 +4365,53 @@
 {
 "tip":"duzenle",
 "anahtar":"haber:0300aeab6d4366a5"
+},
+{
+"tip":"duzenle",
+"anahtar":"haber:0f61c907f2bbf4c0"
+},
+{
+"tip":"yeni",
+"anahtar":"resmigazete:20261207-4-2"
 }
 ],
 "memurlar":{
 "eksikler":{},
-"son_no":87174
+"son_no":87180
 },
 "kaynak_sagligi":{
 "kariyerkapisi":{
-"hata":27,
+"hata":28,
 "uyari":true,
-"son_hata":"HTTPSConnectionPool(host='api.kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /api/ilan/GetIseAlimPage (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.kariyerkapisi.gov.tr', port=443) at 0x716a9ee74b60>, 'Connection to api.kariyerkapisi.gov.tr timed out. (connect timeout=6"
+"son_hata":"HTTPSConnectionPool(host='api.kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /api/ilan/GetIseAlimPage (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.kariyerkapisi.gov.tr', port=443) at 0x7cf40ca684d0>, 'Connection to api.kariyerkapisi.gov.tr timed out. (connect timeout=6"
 },
 "resmigazete":{
 "hata":0,
 "uyari":false,
-"son_basari":1796572754.3142183
+"son_basari":1796629947.1792312
 },
 "memurlar":{
 "hata":0,
 "uyari":false,
-"son_basari":1796572760.206309
+"son_basari":1796629954.5767744
 },
 "haber":{
 "hata":0,
 "uyari":false,
-"son_basari":1796572765.013055
+"son_basari":1796629959.4762247
 }
 },
 "gunluk":{
-"tarih":"2026-12-06",
-"taranan":5,
-"elenen":4,
-"kpssli":0,
-"kpssli_gonderilen":0,
-"tekrar":1,
+"tarih":"2026-12-07",
+"taranan":14,
+"elenen":11,
+"kpssli":1,
+"kpssli_gonderilen":1,
+"tekrar":2,
 "gonderilen":0
 },
 "ilk_calisma_bitti":true,
-"son_calisma":"2026-12-06T18:59:06+03:00",
+"son_calisma":"2026-12-07T10:52:13+03:00",
 "son_ozet":"2026-12-06",
 "kpssli_gecis_bitti":true
 }
