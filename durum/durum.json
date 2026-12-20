@@ -867,7 +867,12 @@
 "memurlar:87298":1797663696.2028484,
 "memurlar:87299":1797663696.2028484,
 "haber:73009e56150b8ec1":1797663696.2028484,
-"haber:519674636c3aed1e":1797695035.8603287
+"haber:519674636c3aed1e":1797695035.8603287,
+"resmigazete:20261220-4-1":1797750248.6005566,
+"resmigazete:20261220-4-2":1797750248.6005566,
+"resmigazete:20261220-4-3":1797750248.6005566,
+"haber:232ef69e7ae33a52":1797750248.6005566,
+"haber:305b4890aee8d08d":1797750248.6005566
 },
 "kayitlar":[
 {
@@ -1508,10 +1513,17 @@
 [
 "memurlar.net",
 "https://ilan.memurlar.net/ilan/87172"
+],
+[
+"Resmî Gazete",
+"https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-4-1.pdf"
 ]
 ],
 "govde":"🟢 <b>KPSS ŞARTSIZ</b>  <i>(haber)</i>\n\n<b>Emniyet Genel Müdürlüğü 5 İlde KPSS’siz 16 Sürekli İşçi Alıyor: Seyis ve Nalbant da Var</b>\n👥 Kadro: 16\n📝 Haberde KPSS şartı olmadığı yazıyor — resmî ilanı mutlaka kontrol et.",
-"mesaj_id":20
+"mesaj_id":20,
+"notlar":[
+"⚠️ <b>Güncelleme:</b> Resmî Gazete metninde KPSS şartı görünüyor, dikkat!"
+]
 },
 {
 "anahtar":"haber:d336538d9ca97c47",
@@ -7109,6 +7121,10 @@
 [
 "memurlar.net",
 "https://ilan.memurlar.net/ilan/87279"
+],
+[
+"Resmî Gazete",
+"https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-4-2.pdf"
 ]
 ],
 "govde":"🔵 <b>KPSS ŞARTLI</b>\n\n<b>İstanbul Kadıköy Belediyesi 31 zabıta memuru alacak</b>\n📍 Yer: İstanbul\n⏳ Son başvuru: <b>19 Mart 2027</b> (92 gün kaldı)\n📝 KPSS puanı isteniyor."
@@ -7717,6 +7733,40 @@
 ]
 ],
 "govde":"🟢 <b>KPSS ŞARTSIZ</b>  <i>(haber)</i>\n\n<b>Çevre Bakanlığı 28 Personel Alımı Yapacak! KPSS Şartı Olmadan Atama</b>\n👥 Kadro: 28\n📝 Haberde KPSS şartı olmadığı yazıyor — resmî ilanı mutlaka kontrol et."
+},
+{
+"anahtar":"resmigazete:20261220-4-3",
+"kaynak":"resmigazete",
+"karar":"kpsssiz",
+"iz":{
+"kurum":[
+"bulent",
+"ecevit",
+"univers",
+"zonguld"
+],
+"baslik":[
+"bulent",
+"ecevit",
+"gazete",
+"resmi",
+"zonguld"
+],
+"mh":"uJQOABY2CwCG8g8AehYOALinDQBT6hoAFy5CAK0fKACOCgUA/8sJAFZHKACKxx4AzQgQAOn2DABKHhQAMugKANG3DgBhTjcAUZsJAG9cQQD1xxQAUUBGAP/akQBYrSQAypoZAAy2MwBBWgEAgToPADGdHQAhfREAG6QJAMmqFQCdoOkA5P06ACx6IQBH0z4Av/soAAQZAQADL1oA+RIsAFcWCABVvAEA5lkPAN9eHABQ8AoAJR4XAFkDKgAAHwkAjFIUACkvFwBOEwQAixcHAAYdBQAZNwYAIUgDAFqZJQCtJyUAhssnAL6AHAAn7hUAMSEIAH21BQAmGgwAl2YQAAG9SAD8zAsAVPYiAKvMDgCIUhYAM2w0AAMOJwAQ3AIAhuUvAFuSJACEjgEAxh8CACB/GQB2+AAAsCABAJUTGQB+WycAWcgHAJylAACMhwwA32APAKQXOgCK4QAAgEQhAMxOFwAf3wUAjuwDAE4UQADk6gIAU+MbAAeSLACmXTAAAqoUAFawHwBewQkA3eUJAHQ+iAC2PgwAc68KAELkFgDwfxkACbEZAMgWGgBLpQAAdGgFAD6PDgDuDQAA4pZaANKnTADUuA8AGsk7APSbHwC9sREARLscAM2EDwA1QTIApT8nAOVOSAArRQwANI8FAAmEBQDmCAAANBgQAMpUCgA=",
+"son":null,
+"kadro":null,
+"kaynak":"resmigazete"
+},
+"ts":1797750248.6005566,
+"baslik":"Zonguldak Bülent Ecevit Üniversitesi Rektörlüğü – Resmî Gazete ilanı (20.12.2026)",
+"son":null,
+"linkler":[
+[
+"Resmî Gazete",
+"https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-4-3.pdf"
+]
+],
+"govde":"🟢 <b>KPSS ŞARTSIZ</b>\n\n<b>Zonguldak Bülent Ecevit Üniversitesi Rektörlüğü – Resmî Gazete ilanı (20.12.2026)</b>\n🏛 Zonguldak Bülent Ecevit Üniversitesi Rektörlüğünden\n🎓 Eğitim: Lisans\n📍 Yer: Zonguldak\n📝 İlan metninin tamamı tarandı, KPSS şartı geçmiyor."
 }
 ],
 "bekleyen_belirsiz":[],
@@ -8508,6 +8558,14 @@
 {
 "tip":"yeni",
 "anahtar":"haber:519674636c3aed1e"
+},
+{
+"tip":"duzenle",
+"anahtar":"haber:0300aeab6d4366a5"
+},
+{
+"tip":"yeni",
+"anahtar":"resmigazete:20261220-4-3"
 }
 ],
 "memurlar":{
@@ -8519,38 +8577,38 @@
 },
 "kaynak_sagligi":{
 "kariyerkapisi":{
-"hata":53,
+"hata":54,
 "uyari":true,
-"son_hata":"HTTPSConnectionPool(host='api.kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /api/ilan/GetIseAlimPage (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.kariyerkapisi.gov.tr', port=443) at 0x7fb4376e7a10>, 'Connection to api.kariyerkapisi.gov.tr timed out. (connect timeout=6"
+"son_hata":"HTTPSConnectionPool(host='api.kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /api/ilan/GetIseAlimPage (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.kariyerkapisi.gov.tr', port=443) at 0x7fe280053b60>, 'Connection to api.kariyerkapisi.gov.tr timed out. (connect timeout=6"
 },
 "resmigazete":{
 "hata":0,
 "uyari":false,
-"son_basari":1797695043.6778274
+"son_basari":1797750263.5794144
 },
 "memurlar":{
 "hata":0,
 "uyari":false,
-"son_basari":1797695048.6195674
+"son_basari":1797750270.9185617
 },
 "haber":{
 "hata":0,
 "uyari":false,
-"son_basari":1797695053.5300767,
+"son_basari":1797750275.9033768,
 "son_hata":"HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22KPSS+%C5%9Farts%C4%B1z%22+al%C4%B1m+when%3A2d&hl=tr&gl=TR&ceid=TR:tr (Caused by ResponseError('too many 503 error responses'))"
 }
 },
 "gunluk":{
-"tarih":"2026-12-19",
-"taranan":27,
-"elenen":10,
-"kpssli":1,
-"kpssli_gonderilen":1,
-"tekrar":2,
+"tarih":"2026-12-20",
+"taranan":5,
+"elenen":0,
+"kpssli":0,
+"kpssli_gonderilen":0,
+"tekrar":4,
 "gonderilen":0
 },
 "ilk_calisma_bitti":true,
-"son_calisma":"2026-12-19T18:43:55+03:00",
+"son_calisma":"2026-12-20T10:04:08+03:00",
 "son_ozet":"2026-12-19",
 "kpssli_gecis_bitti":true
 }
