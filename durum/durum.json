@@ -951,7 +951,22 @@
 "haber:0cff8ac678dfea60":1797955149.3970802,
 "haber:919de27a9aac2589":1797955149.3970802,
 "haber:87e7b9d78593514d":1797955149.3970802,
-"haber:b8a2b303bd7fb5cf":1797955149.3970802
+"haber:b8a2b303bd7fb5cf":1797955149.3970802,
+"resmigazete:20261223-4-1":1798033910.642543,
+"resmigazete:20261223-4-2":1798033910.642543,
+"resmigazete:20261223-4-3":1798033910.642543,
+"resmigazete:20261223-4-4":1798033910.642543,
+"resmigazete:20261223-4-5":1798033910.642543,
+"resmigazete:20261223-4-6":1798033910.642543,
+"resmigazete:20261223-4-7":1798033910.642543,
+"resmigazete:20261223-4-8":1798033910.642543,
+"resmigazete:20261223-4-9":1798033910.642543,
+"resmigazete:20261223-4-10":1798033910.642543,
+"resmigazete:20261223-4-11":1798033910.642543,
+"resmigazete:20261223-4-12":1798033910.642543,
+"haber:f8c93dc7ccf3d361":1798033910.642543,
+"haber:56d393f80b9689c8":1798033910.642543,
+"haber:ea5f82ac7c06482f":1798033910.642543
 },
 "kayitlar":[
 {
@@ -6220,6 +6235,10 @@
 [
 "memurlar.net",
 "https://ilan.memurlar.net/ilan/87234"
+],
+[
+"Resmî Gazete",
+"https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-1.pdf"
 ]
 ],
 "govde":"🟢 <b>KPSS ŞARTSIZ</b>  <i>(haber)</i>\n\n<b>Adalet Bakanlığı’ndan KPSS’siz Personel Alımı: Başvurular Başladı, Kura İle Yerleştirme Yapılacak!</b>\n📝 Haberde KPSS şartı olmadığı yazıyor — resmî ilanı mutlaka kontrol et."
@@ -8514,6 +8533,80 @@
 ]
 ],
 "govde":"🟢 <b>KPSS ŞARTSIZ</b>  <i>(haber)</i>\n\n<b>KPSS şartı yok! Sağlık Bakanlığı Kütahya’da 68 personel alacak</b>\n👥 Kadro: 68\n📍 Yer: Kütahya\n📝 Haberde KPSS şartı olmadığı yazıyor — resmî ilanı mutlaka kontrol et."
+},
+{
+"anahtar":"resmigazete:20261223-4-11",
+"kaynak":"resmigazete",
+"karar":"kpssli",
+"iz":{
+"kurum":[
+"balikes",
+"univers"
+],
+"baslik":[
+"balikes",
+"gazete",
+"resmi"
+],
+"mh":"1okjALm2gwAq3TwAkhYkAI4dUwDrVCMAp2QLAAq1OgCRGOEATq8SAOm+QwC5jzIABYwlAGQ/CQA/J2wAAqwsAOS/kwCzKSQAZC8WAF70awBPepEA+nEeAL/eBADtSiEAcM8/AJXFfABlcjQAqKxTAADChAAq7zEAGdGFAH8BSgD2+20AWW9JAJa6SAAd1w4Ab+gMAP7mHAA5iSsAFXIUACfYAQA3cioAC8MwADFSEQCrHgQAuSEMALvNBgCWWikAHOQAAIhIAQDK9McA9hu8ACBNGgCKy0sAcAgQAJ4/IADwOVgAj9tuAOXWCADZEy4AMlAMAFWcMgCGYwUATEJhAI+tQgBoZ0oA0xx/AKAldAAujFoAAAJuAExJHQCZ6DIAZUiYAMEBDAAIuggApMBVAN3CgAB0/h4ABXkMAHdIEwBmjagAIrIMAHM3FwAV+CYAPjlxAA+2AwCaTdsAwtkcAL4/SQBFOhIA7F8zAKSiQADp1RUAP+hGABewAABXEcQAYOg4ACWxZQDqcCQA+Q4OAJOBMABDlzQAnt0ZAENroADoYQIA6+0DAI/KVgCLkGwAGLk9AAjFuQCoXgMAmfApABDQ7AAvFwcA9p8GAJncDQDzcYQAWMpXAH6kLwDlKbAAoBVSALMJBwB7JIMASCkqAFIUBADpJzIADcE4AOJtEwA=",
+"son":"2027-01-06",
+"kadro":"2",
+"kaynak":"resmigazete"
+},
+"ts":1798033910.642543,
+"baslik":"Balıkesir Üniversitesi Rektörlüğü – Resmî Gazete ilanı (23.12.2026)",
+"son":"2027-01-06",
+"linkler":[
+[
+"Resmî Gazete",
+"https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-11.pdf"
+]
+],
+"govde":"🔵 <b>KPSS ŞARTLI</b>\n\n<b>Balıkesir Üniversitesi Rektörlüğü – Resmî Gazete ilanı (23.12.2026)</b>\n🏛 Balıkesir Üniversitesi Rektörlüğünden\n👥 Kadro: 2\n🎓 Eğitim: İlkokul/Ortaokul, Lise, Ön lisans\n📍 Yer: Balıkesir\n⏳ Son başvuru: <b>6 Ocak 2027</b> (14 gün kaldı)\n📝 KPSS puanı isteniyor."
+},
+{
+"anahtar":"haber:f8c93dc7ccf3d361",
+"kaynak":"haber",
+"karar":"kpsssiz",
+"iz":{
+"kurum":[
+"alimind",
+"aralik",
+"da",
+"gun",
+"kadrola",
+"kpss",
+"kurumun",
+"sartsiz",
+"son",
+"var"
+],
+"baslik":[
+"alimind",
+"aralik",
+"gun",
+"kadrola",
+"kpss",
+"kurumun",
+"sartsiz",
+"son",
+"var"
+],
+"mh":"",
+"son":null,
+"kadro":"355",
+"kaynak":"haber"
+},
+"ts":1798033910.642543,
+"baslik":"4 Kurumun 355 Personel Alımında Son Gün 25 Aralık! KPSS Şartsız Kadrolar da Var",
+"son":null,
+"linkler":[
+[
+"Haber (İşin Olsa)",
+"https://news.google.com/rss/articles/CBMipwFBVV95cUxNeFJrcktaV1pPNnBtZGZXMzdyMmVWSTVyZ0pjM2xLbWhQTDVueTY2SmxSUjJYSmgzZFZkT3k4YXpMZW9QM3ZRcThmUFVDVk1EckNZemM1ZmpjeTllc05oTTJUa0hpby1MX1JJaUdwbnFUeDM2XzA2LWxyVzFDMHduLUp4X2xaQ3c0eFlaanhSQl9IVE5oMlNWZ1BHbEYtUG5kY3BZWmc4UQ?oc=5"
+]
+],
+"govde":"🟢 <b>KPSS ŞARTSIZ</b>  <i>(haber)</i>\n\n<b>4 Kurumun 355 Personel Alımında Son Gün 25 Aralık! KPSS Şartsız Kadrolar da Var</b>\n👥 Kadro: 355\n📝 Haberde KPSS şartı olmadığı yazıyor — resmî ilanı mutlaka kontrol et."
 }
 ],
 "bekleyen_belirsiz":[],
@@ -9389,6 +9482,14 @@
 {
 "tip":"yeni",
 "anahtar":"haber:b8a2b303bd7fb5cf"
+},
+{
+"tip":"yeni",
+"anahtar":"resmigazete:20261223-4-11"
+},
+{
+"tip":"yeni",
+"anahtar":"haber:f8c93dc7ccf3d361"
 }
 ],
 "memurlar":{
@@ -9397,17 +9498,17 @@
 },
 "kaynak_sagligi":{
 "kariyerkapisi":{
-"hata":59,
+"hata":60,
 "uyari":true,
-"son_hata":"HTTPSConnectionPool(host='api.kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /api/ilan/GetIseAlimPage (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.kariyerkapisi.gov.tr', port=443) at 0x7f3763f52a80>, 'Connection to api.kariyerkapisi.gov.tr timed out. (connect timeout=6"
+"son_hata":"HTTPSConnectionPool(host='api.kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /api/ilan/GetIseAlimPage (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.kariyerkapisi.gov.tr', port=443) at 0x7f7ae8584110>, 'Connection to api.kariyerkapisi.gov.tr timed out. (connect timeout=6"
 },
 "resmigazete":{
 "hata":0,
 "uyari":false,
-"son_basari":1797955158.3232422
+"son_basari":1798033926.6777694
 },
 "memurlar":{
-"hata":3,
+"hata":4,
 "uyari":true,
 "son_basari":1797838748.1920745,
 "son_hata":"memurlar.net sayfalarında hiç ilan numarası bulunamadı (site yapısı değişmiş olabilir)"
@@ -9415,21 +9516,21 @@
 "haber":{
 "hata":0,
 "uyari":false,
-"son_basari":1797955163.7115157,
+"son_basari":1798033932.1471915,
 "son_hata":"HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22KPSS+%C5%9Farts%C4%B1z%22+al%C4%B1m+when%3A2d&hl=tr&gl=TR&ceid=TR:tr (Caused by ResponseError('too many 503 error responses'))"
 }
 },
 "gunluk":{
-"tarih":"2026-12-22",
-"taranan":39,
-"elenen":16,
+"tarih":"2026-12-23",
+"taranan":15,
+"elenen":10,
 "kpssli":1,
 "kpssli_gonderilen":1,
-"tekrar":14,
+"tekrar":3,
 "gonderilen":0
 },
 "ilk_calisma_bitti":true,
-"son_calisma":"2026-12-22T18:59:09+03:00",
+"son_calisma":"2026-12-23T16:51:50+03:00",
 "son_ozet":"2026-12-22",
 "kpssli_gecis_bitti":true
 }
