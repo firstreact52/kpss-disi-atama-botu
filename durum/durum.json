@@ -1013,7 +1013,8 @@
 "resmigazete:20261225-4-26":1798206647.9202206,
 "haber:7744a63bbe56f099":1798206647.9202206,
 "haber:65d93778b1c25e83":1798206647.9202206,
-"haber:2f1538f84633d57b":1798206647.9202206
+"haber:2f1538f84633d57b":1798206647.9202206,
+"haber:3f82aeac224d8ff2":1798230903.6806037
 },
 "kayitlar":[
 {
@@ -8856,6 +8857,42 @@
 ]
 ],
 "govde":"🟢 <b>KPSS ŞARTSIZ</b>  <i>(haber)</i>\n\n<b>KPSS’siz Sağlık Bakanlığı İşçi Alımı: Gelir 80 Bin TL</b>\n📝 Haberde KPSS şartı olmadığı yazıyor — resmî ilanı mutlaka kontrol et."
+},
+{
+"anahtar":"haber:3f82aeac224d8ff2",
+"kaynak":"haber",
+"karar":"kpsssiz",
+"iz":{
+"kurum":[
+"belediy",
+"dev",
+"hamlesi",
+"istihda"
+],
+"baslik":[
+"belediy",
+"dev",
+"hamlesi",
+"ilde",
+"istihda",
+"kpss",
+"siz"
+],
+"mh":"",
+"son":null,
+"kadro":"2755",
+"kaynak":"haber"
+},
+"ts":1798230903.6806037,
+"baslik":"Belediyelerden Dev İstihdam Hamlesi: 55 İlde KPSS’siz 2755 İşçi Alımı!",
+"son":null,
+"linkler":[
+[
+"Haber (Kamu Son Dakika Haberleri)",
+"https://news.google.com/rss/articles/CBMitAFBVV95cUxNRjBuYXlqMVk2OU8tTVFzWEpMd25ScEx1YThpVlpULWdDZ0ZfV2NZS3JKamFKUUgyZTdHX1JjN0pacVRMS2JHOWRaTHFRNG5GVUJDS2RLRG5NU05KZDVrSzhPdjFxeWVjWk9sN3U4SW1fV01KbWJ5NVZmNWdOMUtSS1FBVmM1ZWNQbWE4NFlKTjg1eENMcWpuS2M0Qk5fajEzZW5RSUQxcmRDZGU1c1pKTjhoSmg?oc=5"
+]
+],
+"govde":"🟢 <b>KPSS ŞARTSIZ</b>  <i>(haber)</i>\n\n<b>Belediyelerden Dev İstihdam Hamlesi: 55 İlde KPSS’siz 2755 İşçi Alımı!</b>\n👥 Kadro: 2755\n📝 Haberde KPSS şartı olmadığı yazıyor — resmî ilanı mutlaka kontrol et."
 }
 ],
 "bekleyen_belirsiz":[],
@@ -9767,6 +9804,10 @@
 {
 "tip":"yeni",
 "anahtar":"haber:2f1538f84633d57b"
+},
+{
+"tip":"yeni",
+"anahtar":"haber:3f82aeac224d8ff2"
 }
 ],
 "memurlar":{
@@ -9775,17 +9816,17 @@
 },
 "kaynak_sagligi":{
 "kariyerkapisi":{
-"hata":64,
+"hata":65,
 "uyari":true,
-"son_hata":"HTTPSConnectionPool(host='api.kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /api/ilan/GetIseAlimPage (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.kariyerkapisi.gov.tr', port=443) at 0x7f1339b0c0e0>, 'Connection to api.kariyerkapisi.gov.tr timed out. (connect timeout=6"
+"son_hata":"HTTPSConnectionPool(host='api.kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /api/ilan/GetIseAlimPage (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.kariyerkapisi.gov.tr', port=443) at 0x7fe5b4c6f800>, 'Connection to api.kariyerkapisi.gov.tr timed out. (connect timeout=6"
 },
 "resmigazete":{
 "hata":0,
 "uyari":false,
-"son_basari":1798206684.9427085
+"son_basari":1798230917.372772
 },
 "memurlar":{
-"hata":8,
+"hata":9,
 "uyari":true,
 "son_basari":1797838748.1920745,
 "son_hata":"memurlar.net sayfalarında hiç ilan numarası bulunamadı (site yapısı değişmiş olabilir)"
@@ -9793,13 +9834,13 @@
 "haber":{
 "hata":0,
 "uyari":false,
-"son_basari":1798206690.2273116,
+"son_basari":1798230922.3088763,
 "son_hata":"HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22KPSS+%C5%9Farts%C4%B1z%22+al%C4%B1m+when%3A2d&hl=tr&gl=TR&ceid=TR:tr (Caused by ResponseError('too many 503 error responses'))"
 }
 },
 "gunluk":{
 "tarih":"2026-12-25",
-"taranan":28,
+"taranan":29,
 "elenen":19,
 "kpssli":3,
 "kpssli_gonderilen":3,
@@ -9807,7 +9848,7 @@
 "gonderilen":0
 },
 "ilk_calisma_bitti":true,
-"son_calisma":"2026-12-25T16:50:47+03:00",
-"son_ozet":"2026-12-24",
+"son_calisma":"2026-12-25T23:35:03+03:00",
+"son_ozet":"2026-12-25",
 "kpssli_gecis_bitti":true
 }
