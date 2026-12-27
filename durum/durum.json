@@ -1030,7 +1030,18 @@
 "resmigazete:20261226-4-14":1798290481.3603337,
 "resmigazete:20261226-4-15":1798290481.3603337,
 "resmigazete:20261226-4-16":1798290481.3603337,
-"haber:377cbec35ff20225":1798290481.3603337
+"haber:377cbec35ff20225":1798290481.3603337,
+"resmigazete:20261227-4-1":1798377691.82389,
+"resmigazete:20261227-4-2":1798377691.82389,
+"resmigazete:20261227-4-3":1798377691.82389,
+"resmigazete:20261227-4-4":1798377691.82389,
+"resmigazete:20261227-4-5":1798377691.82389,
+"resmigazete:20261227-4-6":1798377691.82389,
+"resmigazete:20261227-4-7":1798377691.82389,
+"resmigazete:20261227-4-8":1798377691.82389,
+"haber:6b935a5cc1f5fb47":1798377691.82389,
+"haber:d1b9a5b1a098097b":1798377691.82389,
+"haber:279d03cff9b30109":1798377691.82389
 },
 "kayitlar":[
 {
@@ -8957,6 +8968,107 @@
 ]
 ],
 "govde":"🔵 <b>KPSS ŞARTLI</b>\n\n<b>Erzurum İli Pazaryolu Belediye Başkanlığı – Resmî Gazete ilanı (26.12.2026)</b>\n🏛 Erzurum İli Pazaryolu Belediye Başkanlığından\n🎓 Eğitim: Lisans\n📍 Yer: Erzurum\n⏳ Son başvuru: <b>3 Şubat 2027</b> (39 gün kaldı)\n📝 KPSS puanı isteniyor."
+},
+{
+"anahtar":"resmigazete:20261227-4-6",
+"kaynak":"resmigazete",
+"karar":"kpssli",
+"iz":{
+"kurum":[
+"bilecik",
+"idaresi",
+"ozel"
+],
+"baslik":[
+"bilecik",
+"gazete",
+"idaresi",
+"ozel",
+"resmi"
+],
+"mh":"35Q6AIGfVgB1VSQAp20AALqVFQA8pg0AIDcxAOStMAC+aisATRhJAPD8EAA47DAAbOIJAEQOGwB+JB4ANvYIAGeqWwEUZbEACacMAOOjkQBQUQkAMLcXAIUsMAD1nSYA2y00ALP0FgAXJVIA0hRTAJMIBwDiOwQAVw8YAH3YOQAZVx4A2mkSANnMGABIEiEAY10uAP4wBQBd9jkA/j07ADSFpAD6SwAAwZUbACT3WABbDUwAF+MMAFRJSAC6RA4AVowBANopXgCoPToAGrWGAGfUMgDs+lMAZ9wRAPW6xgBQHRYA8OxdAEaZBwCMlBwAB5ZlAFnZDAAPUg4AbzUnAM2GKwBqGxMAkSY6AFghAQDC2tkAje9SAFH9FAGrQFoAJQYHAJx4WACTLgEAId4uAJtxoACkFDsAh8NDAAiULAB6AAYA+Ag4AB4lBgDl9xUASd0NAK8/PQCLk10AwltSAG7zDQA0UhcAACqJAOCsMQAS/1AAgMIRADVDPAAYyDMAgQAOAPGxGQA4eSUA+Q4OAHzpBwCGV40AfjsBAPomLgAfKAQAfWoWACTvBgBBqyoAbWIcAE6yEwA+siIAV9Y1ABDlLQDwekMAMqIIAJ21VAB7XD4AWd6MACA2KQCxoxgA7ZZGAA5PkgFp8BoAZJIGAEp5kQD7B04AyG8TAKqrLgA=",
+"son":"2027-02-12",
+"kadro":null,
+"kaynak":"resmigazete"
+},
+"ts":1798377691.82389,
+"baslik":"Bilecik İl Özel İdaresi – Resmî Gazete ilanı (27.12.2026)",
+"son":"2027-02-12",
+"linkler":[
+[
+"Resmî Gazete",
+"https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261227-4-6.pdf"
+]
+],
+"govde":"🔵 <b>KPSS ŞARTLI</b>\n\n<b>Bilecik İl Özel İdaresi – Resmî Gazete ilanı (27.12.2026)</b>\n🏛 Bilecik İl Özel İdaresinden\n🎓 Eğitim: Lisans\n📍 Yer: Bilecik\n⏳ Son başvuru: <b>12 Şubat 2027</b> (47 gün kaldı)\n📝 KPSS puanı isteniyor."
+},
+{
+"anahtar":"resmigazete:20261227-4-7",
+"kaynak":"resmigazete",
+"karar":"kpssli",
+"iz":{
+"kurum":[
+"belediy",
+"ili",
+"pazar",
+"rize"
+],
+"baslik":[
+"gazete",
+"ili",
+"pazar",
+"resmi",
+"rize"
+],
+"mh":"VgodAEZLBwA1xwEAp20AAFmHXAA8pg0AnmMlALnmFAAhhAkABcMeAPD8EAAlhSAAQP1QAKZsOQCjowcANvYIAFYRFQA9RIMALhYAAOBOYQDneWcAII0LAJr5MgDv/hkA2y00APPDDQCkRSsAjU0xAOOeNQDiOwQAQMElAF03KgAZVx4A2mkSAGPpFABFiA0Axg8pAKCuHwBd9jkA/j07AD25AAD6SwAAL+IHALPEGwD7cUkAwLImAIK8GwD0OhMAedlDAF+QMACg5xEAUDwrAL+IOgC7DjkAU/sLAE5gOwBePBUA/lUAAEaZBwCMlBwAmCUXAFb6AwAjPCQAVvABACtNEQBRdQAAOCUIAITFSAAH7B0Aje9SAGIOIQCQfkoAQi4nANIDCgCTLgEAxAwDACboGACiiFIAh8NDAAiULACc0wMAB6w0AB4lBgAjNwcASd0NADUWAwDg2QQAvYghAG7zDQAkmDEAg6AYANXnGwD1ZJQA3ys0ANxWAgCCQloAaaYxAGWCBgAO3VcA2xgJAHzpBwCxdxwAiCkBAPomLgDgZq8AfWoWACTvBgCBjiUAKg4NAE6yEwCLhAAAdY8HAIYCEACLlwMAMqIIAA5HIgAl9D4A1DUPABjvAABcBIUAmLorAHAZCQDKMBQAZJIGAFVXXwBYoAwAyG8TAKqrLgA=",
+"son":"2027-02-17",
+"kadro":null,
+"kaynak":"resmigazete"
+},
+"ts":1798377691.82389,
+"baslik":"Rize İli Pazar Belediye Başkanlığı – Resmî Gazete ilanı (27.12.2026)",
+"son":"2027-02-17",
+"linkler":[
+[
+"Resmî Gazete",
+"https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261227-4-7.pdf"
+]
+],
+"govde":"🔵 <b>KPSS ŞARTLI</b>\n\n<b>Rize İli Pazar Belediye Başkanlığı – Resmî Gazete ilanı (27.12.2026)</b>\n🏛 Rize İli Pazar Belediye Başkanlığından\n🎓 Eğitim: Lisans\n📍 Yer: Rize\n⏳ Son başvuru: <b>17 Şubat 2027</b> (52 gün kaldı)\n📝 KPSS puanı isteniyor."
+},
+{
+"anahtar":"resmigazete:20261227-4-8",
+"kaynak":"resmigazete",
+"karar":"kpssli",
+"iz":{
+"kurum":[
+"belediy",
+"ili",
+"sarayke",
+"yozgat"
+],
+"baslik":[
+"gazete",
+"ili",
+"resmi",
+"sarayke",
+"yozgat"
+],
+"mh":"35Q6AEZLBwA1xwEAa561AN5IFAA8pg0AnmMlALnmFABIJdEAL0tTAPD8EACr+0IAQP1QAEKQFQAQxxMAm90FAFYRFQBmvB8ACacMAIQomwBu5WQAII0LAJr5MgDv/hkA+bJQALP0FgCkRSsAuK4jACnWPADiOwQAQMElALOCAwAZVx4AHUIAACrSRgAVJCgAB6Q0AAczHwCnXjcA/j07AEFxBQD6SwAAL+IHABDqGAANTQYABdW/AIK8GwA7XAUBedlDAF+QMABQdwEAJAlUAPJ3cQC7DjkAU/sLALuKkABQHRYA/SUSAEaZBwAuT4QAB5ZlAP8LEQBk+YMAG3YhALN/GQAqM3gAeGwJAITFSADv6eoAccJWACpdCAB3Ul8AQi4nADHIVgCTLgEAEQEfACboGABaz64AAaUwAAiULACl6QwA/e5RAB4lBgAjNwcASd0NAGPUFAA6lwoAvHV3AG7zDQDitAMAXAuOAF99OAC60XsA+yRAANxWAgAs71UAxTQ6AGWCBgAO3VcA2xgJAPc4kwBtox0AiCkBAPomLgBbhBgAfWoWANz2BQC/9RoAKg4NAE6yEwCgD44AdY8HADINJQDW9kIAMqIIANAuMgBSWQQA1DUPAD47XABcBIUAkRIGAKiBaAA2insAZJIGACGECgBPZGwA2YMbAL0GIQA=",
+"son":null,
+"kadro":null,
+"kaynak":"resmigazete"
+},
+"ts":1798377691.82389,
+"baslik":"Yozgat İli Saraykent Belediye Başkanlığı – Resmî Gazete ilanı (27.12.2026)",
+"son":null,
+"linkler":[
+[
+"Resmî Gazete",
+"https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261227-4-8.pdf"
+]
+],
+"govde":"🔵 <b>KPSS ŞARTLI</b>\n\n<b>Yozgat İli Saraykent Belediye Başkanlığı – Resmî Gazete ilanı (27.12.2026)</b>\n🏛 Yozgat İli Saraykent Belediye Başkanlığından\n🎓 Eğitim: Ön lisans, Lisans\n📍 Yer: Yozgat\n📝 KPSS puanı isteniyor."
 }
 ],
 "bekleyen_belirsiz":[],
@@ -9876,6 +9988,18 @@
 {
 "tip":"yeni",
 "anahtar":"resmigazete:20261226-4-11"
+},
+{
+"tip":"yeni",
+"anahtar":"resmigazete:20261227-4-6"
+},
+{
+"tip":"yeni",
+"anahtar":"resmigazete:20261227-4-7"
+},
+{
+"tip":"yeni",
+"anahtar":"resmigazete:20261227-4-8"
 }
 ],
 "memurlar":{
@@ -9884,17 +10008,17 @@
 },
 "kaynak_sagligi":{
 "kariyerkapisi":{
-"hata":67,
+"hata":68,
 "uyari":true,
-"son_hata":"HTTPSConnectionPool(host='api.kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /api/ilan/GetIseAlimPage (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.kariyerkapisi.gov.tr', port=443) at 0x7faa74984110>, 'Connection to api.kariyerkapisi.gov.tr timed out. (connect timeout=6"
+"son_hata":"HTTPSConnectionPool(host='api.kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /api/ilan/GetIseAlimPage (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.kariyerkapisi.gov.tr', port=443) at 0x7f13eb162540>, 'Connection to api.kariyerkapisi.gov.tr timed out. (connect timeout=6"
 },
 "resmigazete":{
 "hata":0,
 "uyari":false,
-"son_basari":1798313174.2546244
+"son_basari":1798377761.4407363
 },
 "memurlar":{
-"hata":11,
+"hata":12,
 "uyari":true,
 "son_basari":1797838748.1920745,
 "son_hata":"memurlar.net sayfalarında hiç ilan numarası bulunamadı (site yapısı değişmiş olabilir)"
@@ -9902,21 +10026,21 @@
 "haber":{
 "hata":0,
 "uyari":false,
-"son_basari":1798313179.560379,
+"son_basari":1798377766.851988,
 "son_hata":"HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22KPSS+%C5%9Farts%C4%B1z%22+al%C4%B1m+when%3A2d&hl=tr&gl=TR&ceid=TR:tr (Caused by ResponseError('too many 503 error responses'))"
 }
 },
 "gunluk":{
-"tarih":"2026-12-26",
-"taranan":16,
-"elenen":12,
-"kpssli":1,
-"kpssli_gonderilen":1,
+"tarih":"2026-12-27",
+"taranan":11,
+"elenen":5,
+"kpssli":3,
+"kpssli_gonderilen":3,
 "tekrar":3,
 "gonderilen":0
 },
 "ilk_calisma_bitti":true,
-"son_calisma":"2026-12-26T22:25:51+03:00",
+"son_calisma":"2026-12-27T16:21:31+03:00",
 "son_ozet":"2026-12-26",
 "kpssli_gecis_bitti":true
 }
