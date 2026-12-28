@@ -1043,7 +1043,21 @@
 "haber:d1b9a5b1a098097b":1798377691.82389,
 "haber:279d03cff9b30109":1798377691.82389,
 "haber:b69c39cdc7316d37":1798400961.685156,
-"haber:84e6399c7e2365d3":1798400961.685156
+"haber:84e6399c7e2365d3":1798400961.685156,
+"resmigazete:20261228-4-1":1798476193.5018883,
+"resmigazete:20261228-4-2":1798476193.5018883,
+"resmigazete:20261228-4-3":1798476193.5018883,
+"resmigazete:20261228-4-4":1798476193.5018883,
+"resmigazete:20261228-4-5":1798476193.5018883,
+"resmigazete:20261228-4-6":1798476193.5018883,
+"resmigazete:20261228-4-7":1798476193.5018883,
+"resmigazete:20261228-4-8":1798476193.5018883,
+"haber:95c3b92346bcbb86":1798476193.5018883,
+"haber:02109cda14bcf97c":1798476193.5018883,
+"haber:f63c544139a1a5ab":1798476193.5018883,
+"haber:8eee73bdc5902223":1798476193.5018883,
+"haber:101be7fb1fbfcd7a":1798476193.5018883,
+"haber:aeb4ce25da6d99ed":1798476193.5018883
 },
 "kayitlar":[
 {
@@ -1696,6 +1710,10 @@
 [
 "Resmî Gazete",
 "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-9.pdf"
+],
+[
+"Resmî Gazete",
+"https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261228-4-8.pdf"
 ]
 ],
 "govde":"🟢 <b>KPSS ŞARTSIZ</b>  <i>(haber)</i>\n\n<b>Emniyet Genel Müdürlüğü 5 İlde KPSS’siz 16 Sürekli İşçi Alıyor: Seyis ve Nalbant da Var</b>\n👥 Kadro: 16\n📝 Haberde KPSS şartı olmadığı yazıyor — resmî ilanı mutlaka kontrol et.",
@@ -9105,6 +9123,108 @@
 ]
 ],
 "govde":"🟢 <b>KPSS ŞARTSIZ</b>  <i>(haber)</i>\n\n<b>Tarsus Belediyesi KPSS Şartsız 100 Daimi İşçi Alıyor! Başvurular Başladı</b>\n👥 Kadro: 100\n📍 Yer: Mersin\n📝 Haberde KPSS şartı olmadığı yazıyor — resmî ilanı mutlaka kontrol et."
+},
+{
+"anahtar":"resmigazete:20261228-4-4",
+"kaynak":"resmigazete",
+"karar":"kpsssiz",
+"iz":{
+"kurum":[
+"hakkari",
+"univers"
+],
+"baslik":[
+"gazete",
+"hakkari",
+"resmi"
+],
+"mh":"NyMnAcBMBgGfowYAhfubAq2ihAFjajABca4xALHkQgB1/hsAkaAaAl5NEwBvj5cAEnLQACGkSABZBAAA+O+6AO011wCsoMsAlOFEAEruBgCzslkAF3IFAoKCcgB+c1EA0N80Ad7OqQQgSj0A4WuKAOBeEgGTJp8BoOsLAGQwsAB5JnoAbFBBAGKeGAAxiCQBKPAuAqCqwAEQPYkBoCjyAawHiQBT1GwA/zrUABKtSwALExcAcHRMAPCu8gAglooACrFCAI9ZIQNRKkgAV/zfAUwNDQBpUH8A+TROANiWdQDwOVgAzuD/ANh3dQCQ0bEAF6OwA4WtJQDiAPcBYHCCAe1TOgDpEOUAMBqeAWn3wwDt4c4AEwE4ALFOVQASN4QAG7ukANJFEwD4AgsA4ROeABoubAFV6p4AtbRLAL2WpgDQBMwAl69lABBAYADBQxEAgg7OABZQiwBWGU8ASA1xAEWPcQDpCS0C5wL/AKIqmABceVwA+MkPAOfnfQA1g+ABzkktAIPaBADQWJQB6Ik+AFgKBACECgMABblfAZEnfACd8hoBGtkPAAM7HwBpKioA6u1DAAXuJAB/tRAAaQaDATMErgDj1jcA8qUqAZ9ZSQBe2GkBHD3GALluEgC4G9MAYsRqAIqvWAAC5I0AhN6LAWDRbQEpgCQAlAg1AAxgAAA=",
+"son":null,
+"kadro":null,
+"kaynak":"resmigazete"
+},
+"ts":1798476193.5018883,
+"baslik":"Hakkari Üniversitesi Rektörlüğü – Resmî Gazete ilanı (28.12.2026)",
+"son":null,
+"linkler":[
+[
+"Resmî Gazete",
+"https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261228-4-4.pdf"
+]
+],
+"govde":"🟢 <b>KPSS ŞARTSIZ</b>\n\n<b>Hakkari Üniversitesi Rektörlüğü – Resmî Gazete ilanı (28.12.2026)</b>\n🏛 Hakkari Üniversitesi Rektörlüğünden\n🎓 Eğitim: Lise\n📍 Yer: Hakkari\n📝 İlanda KPSS şartı aranmadığı açıkça yazıyor."
+},
+{
+"anahtar":"haber:95c3b92346bcbb86",
+"kaynak":"haber",
+"karar":"kpsssiz",
+"iz":{
+"kurum":[
+"alti",
+"univers"
+],
+"baslik":[
+"aciklan",
+"alti",
+"kadrola",
+"kpss",
+"sinavsi",
+"siz",
+"univers"
+],
+"mh":"",
+"son":null,
+"kadro":"48",
+"kaynak":"haber"
+},
+"ts":1798476193.5018883,
+"baslik":"Altı üniversiteden 48 personel alımı: KPSS'li, KPSS'siz ve sınavsız kadrolar açıklandı",
+"son":null,
+"linkler":[
+[
+"Haber (Ekonomim)",
+"https://news.google.com/rss/articles/CBMixwFBVV95cUxNV1ZLT2hyTDNJVnhNMjZXNGcwbUE5clVUNWRlZWJ4TXMwRkhwRW9xNHp5d3JUNkNKX1lhR0JiNGJNZUNXM3k2aFd2c0Y2aUdFVmtKR1NKRHQ0ekw0WG1qYkpCUmdqMFlpN3gwbVVweDU5Q3lSaXZ3b1lQd1k4dGhXYU1ZTGZfUVhud04zUlZmeDZxVDhFak0wTEFNTXU4S2xMMGdqZy1ZejkxLUR0M2pDS3dYakdwajBHVkxmX1ItTVZZODQyYno4?oc=5"
+]
+],
+"govde":"🟢 <b>KPSS ŞARTSIZ</b>  <i>(haber)</i>\n\n<b>Altı üniversiteden 48 personel alımı: KPSS'li, KPSS'siz ve sınavsız kadrolar açıklandı</b>\n👥 Kadro: 48\n📝 Haberde KPSS şartı olmadığı yazıyor — resmî ilanı mutlaka kontrol et."
+},
+{
+"anahtar":"haber:02109cda14bcf97c",
+"kaynak":"haber",
+"karar":"kpsssiz",
+"iz":{
+"kurum":[
+"da",
+"kadrola",
+"kpss",
+"sinavsi",
+"siz",
+"univers",
+"var"
+],
+"baslik":[
+"kadrola",
+"kpss",
+"sinavsi",
+"siz",
+"univers",
+"var"
+],
+"mh":"",
+"son":null,
+"kadro":"48",
+"kaynak":"haber"
+},
+"ts":1798476193.5018883,
+"baslik":"6 üniversiteye 48 personel alınacak! KPSS’siz ve sınavsız kadrolar da var",
+"son":null,
+"linkler":[
+[
+"Haber (Yeni Alanya)",
+"https://news.google.com/rss/articles/CBMinwFBVV95cUxOa1FQemZWQUxWSjNBaFFQRmdmOHY2andEOFNRM2QwZW9hellUUEtIX29fMjhOMVF4Qm9Ha29iVTZOOVpLdmtla29KOGlHNkxfb1NwVVJHanIwcXhIcWRFZGlHaWdUT1k0N0dFQTAwSnhFLWZVVWhrN1FDbUxYb2hRaEEySmZXUFlHS0dweTNucXV3OGlmZjFuWTFOcjdCdWM?oc=5"
+]
+],
+"govde":"🟢 <b>KPSS ŞARTSIZ</b>  <i>(haber)</i>\n\n<b>6 üniversiteye 48 personel alınacak! KPSS’siz ve sınavsız kadrolar da var</b>\n👥 Kadro: 48\n📝 Haberde KPSS şartı olmadığı yazıyor — resmî ilanı mutlaka kontrol et."
 }
 ],
 "bekleyen_belirsiz":[],
@@ -10040,6 +10160,22 @@
 {
 "tip":"yeni",
 "anahtar":"haber:84e6399c7e2365d3"
+},
+{
+"tip":"yeni",
+"anahtar":"resmigazete:20261228-4-4"
+},
+{
+"tip":"duzenle",
+"anahtar":"haber:0300aeab6d4366a5"
+},
+{
+"tip":"yeni",
+"anahtar":"haber:95c3b92346bcbb86"
+},
+{
+"tip":"yeni",
+"anahtar":"haber:02109cda14bcf97c"
 }
 ],
 "memurlar":{
@@ -10048,17 +10184,17 @@
 },
 "kaynak_sagligi":{
 "kariyerkapisi":{
-"hata":69,
+"hata":70,
 "uyari":true,
-"son_hata":"HTTPSConnectionPool(host='api.kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /api/ilan/GetIseAlimPage (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.kariyerkapisi.gov.tr', port=443) at 0x7f7dec3a4e00>, 'Connection to api.kariyerkapisi.gov.tr timed out. (connect timeout=6"
+"son_hata":"HTTPSConnectionPool(host='api.kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /api/ilan/GetIseAlimPage (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.kariyerkapisi.gov.tr', port=443) at 0x7f42ff0e9370>, 'Connection to api.kariyerkapisi.gov.tr timed out. (connect timeout=6"
 },
 "resmigazete":{
 "hata":0,
 "uyari":false,
-"son_basari":1798400980.665361
+"son_basari":1798476214.4729707
 },
 "memurlar":{
-"hata":13,
+"hata":14,
 "uyari":true,
 "son_basari":1797838748.1920745,
 "son_hata":"memurlar.net sayfalarında hiç ilan numarası bulunamadı (site yapısı değişmiş olabilir)"
@@ -10066,21 +10202,21 @@
 "haber":{
 "hata":0,
 "uyari":false,
-"son_basari":1798400985.8839107,
+"son_basari":1798476219.8606265,
 "son_hata":"HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22KPSS+%C5%9Farts%C4%B1z%22+al%C4%B1m+when%3A2d&hl=tr&gl=TR&ceid=TR:tr (Caused by ResponseError('too many 503 error responses'))"
 }
 },
 "gunluk":{
-"tarih":"2026-12-27",
-"taranan":13,
-"elenen":5,
-"kpssli":3,
-"kpssli_gonderilen":3,
-"tekrar":4,
+"tarih":"2026-12-28",
+"taranan":14,
+"elenen":4,
+"kpssli":0,
+"kpssli_gonderilen":0,
+"tekrar":5,
 "gonderilen":0
 },
 "ilk_calisma_bitti":true,
-"son_calisma":"2026-12-27T22:49:21+03:00",
-"son_ozet":"2026-12-27",
+"son_calisma":"2026-12-28T19:43:13+03:00",
+"son_ozet":"2026-12-28",
 "kpssli_gecis_bitti":true
 }
