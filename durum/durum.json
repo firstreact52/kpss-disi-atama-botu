@@ -1140,7 +1140,10 @@
 "resmigazete:20261230-4-55":1798581074.8934925,
 "resmigazete:20261230-4-56":1798581074.8934925,
 "haber:c86bdc7ce0bccaf2":1798581074.8934925,
-"haber:18467be34631196b":1798581074.8934925
+"haber:18467be34631196b":1798581074.8934925,
+"haber:f3101da7abc12c24":1798640569.9435554,
+"haber:1eaf58962feb0868":1798640569.9435554,
+"haber:d3d862e6e4981588":1798640569.9435554
 },
 "kayitlar":[
 {
@@ -10589,39 +10592,39 @@
 },
 "kaynak_sagligi":{
 "kariyerkapisi":{
-"hata":72,
+"hata":73,
 "uyari":true,
-"son_hata":"HTTPSConnectionPool(host='api.kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /api/ilan/GetIseAlimPage (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.kariyerkapisi.gov.tr', port=443) at 0x7f6d29b12930>, 'Connection to api.kariyerkapisi.gov.tr timed out. (connect timeout=6"
+"son_hata":"HTTPSConnectionPool(host='api.kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /api/ilan/GetIseAlimPage (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.kariyerkapisi.gov.tr', port=443) at 0x7f6f1fb16f60>, 'Connection to api.kariyerkapisi.gov.tr timed out. (connect timeout=6"
 },
 "resmigazete":{
 "hata":0,
 "uyari":false,
-"son_basari":1798581160.0868273
+"son_basari":1798640578.2872255
 },
 "memurlar":{
 "hata":0,
 "uyari":false,
-"son_basari":1798581230.1093543,
+"son_basari":1798640675.631168,
 "son_hata":"memurlar.net sayfalarında hiç ilan numarası bulunamadı (site yapısı değişmiş olabilir)"
 },
 "haber":{
 "hata":0,
 "uyari":false,
-"son_basari":1798581235.003772,
+"son_basari":1798640680.6270437,
 "son_hata":"HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22KPSS+%C5%9Farts%C4%B1z%22+al%C4%B1m+when%3A2d&hl=tr&gl=TR&ceid=TR:tr (Caused by ResponseError('too many 503 error responses'))"
 }
 },
 "gunluk":{
 "tarih":"2026-12-30",
-"taranan":58,
+"taranan":61,
 "elenen":50,
 "kpssli":0,
 "kpssli_gonderilen":0,
-"tekrar":3,
+"tekrar":6,
 "gonderilen":0
 },
 "ilk_calisma_bitti":true,
-"son_calisma":"2026-12-30T00:51:14+03:00",
+"son_calisma":"2026-12-30T17:22:49+03:00",
 "son_ozet":"2026-12-29",
 "kpssli_gecis_bitti":true
 }
